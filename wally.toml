@@ -1,0 +1,9 @@
+[package]
+name = "sbi-n/lluuaauu"
+description = "Luau VM in luau"
+version = "1.0.0"
+license = "MIT"
+authors = ["sbi-n"]
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+exclude = []
